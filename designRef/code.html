@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CLAIRVEX | The Ethereal Vault</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&amp;family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-container": "#44474a",
+                        "secondary": "#e1e3e6",
+                        "surface-container-low": "#0d1320",
+                        "surface-bright": "#232c3e",
+                        "on-error": "#490006",
+                        "error-dim": "#d7383b",
+                        "surface-container-lowest": "#000000",
+                        "error-container": "#9f0519",
+                        "error": "#ff716c",
+                        "on-tertiary": "#290067",
+                        "inverse-on-surface": "#4f5563",
+                        "surface-tint": "#58bfff",
+                        "primary": "#58bfff",
+                        "on-primary-fixed": "#000d18",
+                        "primary-container": "#00b3fe",
+                        "surface-dim": "#080e19",
+                        "surface-container": "#131a27",
+                        "on-background": "#e0e5f6",
+                        "on-primary-container": "#002d44",
+                        "secondary-dim": "#d2d4d7",
+                        "tertiary-fixed": "#bda1ff",
+                        "surface": "#080e19",
+                        "tertiary-dim": "#874cff",
+                        "on-surface-variant": "#a6abba",
+                        "inverse-surface": "#f9f9ff",
+                        "inverse-primary": "#006592",
+                        "primary-fixed": "#00b3fe",
+                        "secondary-fixed": "#e1e3e6",
+                        "secondary-fixed-dim": "#d2d4d7",
+                        "primary-dim": "#00a8ee",
+                        "outline": "#707584",
+                        "on-secondary": "#4f5255",
+                        "on-secondary-fixed-variant": "#595c5e",
+                        "on-tertiary-fixed": "#1f0052",
+                        "tertiary-fixed-dim": "#b190ff",
+                        "surface-container-highest": "#1e2636",
+                        "on-primary": "#003854",
+                        "surface-container-high": "#18202f",
+                        "tertiary": "#ac89ff",
+                        "on-tertiary-fixed-variant": "#4700a7",
+                        "on-secondary-container": "#ced0d3",
+                        "background": "#080e19",
+                        "outline-variant": "#424855",
+                        "tertiary-container": "#7000ff",
+                        "on-error-container": "#ffa8a3",
+                        "on-secondary-fixed": "#3c4042",
+                        "on-surface": "#e0e5f6",
+                        "on-primary-fixed-variant": "#003751",
+                        "on-tertiary-container": "#f8f1ff",
+                        "primary-fixed-dim": "#00a5ea",
+                        "surface-variant": "#1e2636"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; background-color: #080e19; color: #e0e5f6; }
+        .font-headline { font-family: 'Space Grotesk', sans-serif; }
+        .glass-panel { 
+            background: rgba(30, 38, 54, 0.4);
+            backdrop-filter: blur(40px);
+            -webkit-backdrop-filter: blur(40px);
+        }
+        .ghost-border {
+            border: 1px solid rgba(88, 191, 255, 0.15);
+        }
+        .ghost-border:hover {
+            border-color: rgba(88, 191, 255, 0.6);
+        }
+        .metallic-glow {
+            background: linear-gradient(135deg, #58bfff 0%, #00b3fe 100%);
+        }
+        .ambient-glow {
+            box-shadow: 0 20px 50px rgba(0, 180, 255, 0.08);
+        }
+    </style>
+</head>
+<body class="selection:bg-primary/30 overflow-x-hidden">
+<!-- Top Navigation Shell -->
+<nav class="fixed top-0 w-full z-50 bg-slate-950/40 backdrop-blur-3xl shadow-[0_20px_50px_rgba(0,180,255,0.08)]">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-[1920px] mx-auto relative">
+<div class="text-2xl font-black tracking-tighter text-sky-400 italic font-headline">CLAIRVEX</div>
+<div class="hidden md:flex items-center gap-8 font-headline tracking-tight text-sm uppercase">
+<a class="text-slate-300 hover:text-sky-200 transition-colors" href="#">Vault</a>
+<a class="text-slate-300 hover:text-sky-200 transition-colors" href="#">Hardware</a>
+<a class="text-sky-400 font-bold border-b border-sky-400 pb-1" href="#">Market</a>
+<a class="text-slate-300 hover:text-sky-200 transition-colors" href="#">Intel</a>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-slate-300 cursor-pointer hover:bg-sky-400/10 transition-all p-2 rounded-full">shopping_cart</span>
+<span class="material-symbols-outlined text-slate-300 cursor-pointer hover:bg-sky-400/10 transition-all p-2 rounded-full">account_circle</span>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-headline font-bold text-xs uppercase tracking-widest active:scale-95 duration-150 transition-all">Initialize</button>
+</div>
+<div class="bg-gradient-to-r from-sky-400/20 to-transparent h-[1px] w-full absolute bottom-0 left-0"></div>
+</div>
+</nav>
+<main class="relative">
+<!-- Hero Section: The Ethereal Vault -->
+<section class="min-h-screen pt-32 pb-20 px-8 flex flex-col items-center justify-center relative overflow-hidden">
+<!-- Background Depth Elements -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[1200px] h-[1200px] bg-primary/5 rounded-full blur-[120px] -z-10"></div>
+<div class="max-w-[1400px] w-full grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="order-2 lg:order-1 flex flex-col gap-8">
+<div class="flex flex-col gap-2">
+<span class="text-tertiary font-headline font-bold uppercase tracking-[0.3em] text-sm">Now Transcending</span>
+<h1 class="text-6xl md:text-8xl font-headline font-black tracking-tighter leading-none text-on-surface">
+                            BEYOND <br/> <span class="text-primary italic">PHYSICAL</span>
+</h1>
+</div>
+<p class="text-on-surface-variant text-lg max-w-md font-light leading-relaxed">
+                        Experience the apex of 3D processing. The CLAIRVEX hardware suite arrives with zero-latency neural feedback and hyper-realistic haptic response.
+                    </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="metallic-glow text-on-primary px-10 py-5 rounded-xl font-headline font-extrabold text-sm uppercase tracking-widest ambient-glow hover:brightness-110 transition-all">
+                            Pre-order Now
+                        </button>
+<button class="glass-panel ghost-border text-on-surface px-10 py-5 rounded-xl font-headline font-extrabold text-sm uppercase tracking-widest hover:bg-white/10 transition-all">
+                            Explore Vault
+                        </button>
+</div>
+</div>
+<!-- 3D Console Visualization -->
+<div class="order-1 lg:order-2 relative flex items-center justify-center">
+<div class="relative w-full aspect-square max-w-xl group">
+<!-- Holographic Aura -->
+<div class="absolute inset-0 bg-primary/10 blur-[100px] rounded-full scale-110 opacity-50 group-hover:opacity-80 transition-opacity duration-1000"></div>
+<img alt="PS5 Console" class="relative z-10 w-full h-full object-contain drop-shadow-[0_0_80px_rgba(88,191,255,0.2)]" data-alt="Modern white gaming console standing vertically against a dark technological background with neon blue rim lighting and reflections" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfISFV_6bHk71grGv4iylRA8_FY1pzJtkeb5DgpOOjyysmZoAX0uEYN7q7CXo2fUDHeAKKO7C9bXWIt6eHjLZiX9VDOG-k-uS0IDZ1P5Uaydv9D1IpBDAsnIfQasXXSWzRCZiv-tGS92TwtRKY-ERbw8YzqKbCbqlQdzAgpQnjfCilIHy2gtHgIAJ-3cDSfb_cloHdcSgvuDceQlaxN-f8Vj4-A4Jo7QttVSvJ-nf5zHzK6PTCnI3wrSrpFGK682bkrScYXGxgkp8"/>
+<!-- Floating Controller Overlay -->
+<div class="absolute -bottom-10 -left-10 md:-bottom-20 md:-left-20 w-1/2 aspect-video z-20 transform -rotate-12">
+<img alt="DualSense Controller" class="w-full h-full object-contain drop-shadow-[0_30px_50px_rgba(0,0,0,0.5)]" data-alt="High-fidelity white gaming controller floating in zero gravity with soft blue glowing accents and metallic textures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuApgmUyTZpmc8qjy220zYHjHcblUDSA6Qv74CS0H-XsBgVlB_hXa4pooCvGz2D59w2q3dVAndjEQ8w7ai8teAIEmzBIvvWFGFB925W3wdXzcjanUnAE45LIDSWt2Jzen_esXZc-cPFrftAVjyt5DKoHpdisPsS3q4PCOSkYeTIBQqHy7oObznMZi3Stje-i-e69aOrU2TbOGvH9Xxf1jxVuJbtc4I75PNaeHBTBu_ykA1bUvpP3MMndyKyKx_M3uBSppF7p-NNGCPE"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Games: Cinematic Bento Grid -->
+<section class="py-24 px-8 bg-surface-container-low relative">
+<div class="max-w-[1400px] mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div class="flex flex-col gap-4">
+<h2 class="text-4xl md:text-5xl font-headline font-black tracking-tighter text-on-surface">TITLES OF INTEREST</h2>
+<div class="h-1 w-24 metallic-glow"></div>
+</div>
+<p class="text-on-surface-variant font-headline text-xs tracking-[0.2em] uppercase max-w-xs text-right">
+                        Curated selections from the deep archive. Optimization: 100% stable.
+                    </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Featured Game 1 -->
+<div class="md:col-span-2 group relative overflow-hidden rounded-xl glass-panel ghost-border aspect-video flex items-end p-8 transition-all duration-500 hover:shadow-[0_0_40px_rgba(88,191,255,0.1)]">
+<img alt="Game 1" class="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-700" data-alt="Epic cinematic video game landscape with dramatic clouds, massive futuristic spires, and vibrant glowing blue energy conduits" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSoZZJ7LVFVfGI41d6kxeCbdX6RPIgdWPqMDhZqCu61mmNF3IYx4Oj9VivYQyh3_ISgIumHnG6zbFPxeT6mFo_Hp_YmtkRE6wZocs4iLr2jEHnvNJ5G0ghoqREMFGB3KDCOMFhG_VeuVRSdnK667b2kO4m54CHyrptVUuNCXw6lfJX3GuvNtxFsbmuY0RUqHFfDLRcAjMxYWrC4rQIG2rmK1m1nyujnjDQxLUWoI7QFqR3Eabt3eKMPY6Ll40Tm8y-YX2-KIA8nRA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent"></div>
+<div class="relative z-10">
+<span class="bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded text-[10px] font-bold uppercase tracking-widest mb-4 inline-block">Neural-Link Required</span>
+<h3 class="text-3xl font-headline font-bold text-on-surface mb-2">NEON ASCENSION</h3>
+<p class="text-on-surface-variant text-sm max-w-md">Rewrite the source code of the city. A visceral first-person traversal masterpiece.</p>
+</div>
+</div>
+<!-- Featured Game 2 -->
+<div class="group relative overflow-hidden rounded-xl glass-panel ghost-border aspect-[3/4] flex items-end p-8 transition-all duration-500">
+<img alt="Game 2" class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:scale-105 transition-transform duration-700" data-alt="Deep space nebula with swirling purples and blues, tiny distant spacecraft, and detailed planetary ring systems" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBda-8eindNwYQR1-3RFZP96IAsfY7EhEjq-v-fu1jMioB7y3z58_47GyxoYei4zqYcZpYLf-tZOMxEbT0xSZwZB3S1bhTG_qWM7EUeTfTIPHgQUq5QGTl37gpWoklxJLLo82UTW9KKUfPxmqXts7CJCgWT20QDtA8ZR47jlhL1KPw6o4LpsSx7XkqTFyrKp7gEhgHSbNbVzJTV5Lzr78JYegvRDcphyRyRDEG7OwKtZ9CUG2eirdZM_78xVLdhJPqCLSUCgUP2zI8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent"></div>
+<div class="relative z-10">
+<h3 class="text-2xl font-headline font-bold text-on-surface mb-2">VOID DRIFTER</h3>
+<p class="text-on-surface-variant text-sm">Exploration in 8K resolution.</p>
+</div>
+</div>
+<!-- Featured Game 3 -->
+<div class="group relative overflow-hidden rounded-xl glass-panel ghost-border aspect-square flex items-end p-8 transition-all duration-500">
+<img alt="Game 3" class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:scale-105 transition-transform duration-700" data-alt="Abstract glowing circuit board pattern with digital data streams and holographic interfaces in a dark tech atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaPT8P40PcpNx3TNVSCVP0IEzQCGrGKVgWfizvX8xfyKnetEjVEow22iHsgdI1STlLWlSbCjrRiFJFWd7_tLHCYgw7jhKfwhxnnW3Gtj1fKfpaKJdFqp_iyJezFSSCvwMV7N_0mjU59C9lfW9HdTPHSoDEEfpc6zAPs4b4cCX-TjGPFiJBGNXsWinMyVUjwNZsBz8q72e8bARPLRK4JW0a3b49Zv2cGblbAThL-xLXwVuybogmIuKi6Yp58VupQWa3Z35uSBmyQjc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent"></div>
+<div class="relative z-10">
+<h3 class="text-2xl font-headline font-bold text-on-surface mb-2">CORE BREAKER</h3>
+<p class="text-on-surface-variant text-sm">High-stakes tactical breach sim.</p>
+</div>
+</div>
+<!-- Featured Game 4 -->
+<div class="md:col-span-2 group relative overflow-hidden rounded-xl glass-panel ghost-border aspect-video flex items-end p-8 transition-all duration-500">
+<img alt="Game 4" class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:scale-105 transition-transform duration-700" data-alt="Dense futuristic forest with bioluminescent plants, floating glowing spores, and massive mechanical structures in the distance" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcAGCJO_E8aKtCNGy5CUI8Wxf0EIZUnlF8y3ZAVadwLcplDsFBmVAZvHy2JEOMii3Fnb9fmgc1WpYhVIy_eQC8NkQpedGs1OQ5aOaX236VYGgkPhPRl3iFGXLZvPic4Ds3fB5LgAuTW-mBNSmvnF5sF6U7PyblMrYoUnrozMJ_NfWzNZpFJ4eYYabLzTRPuYtnevL5iC-WXE5XRGkMW2kWzcmyRBksBm0KKKhKgXNrZfJ4tQmjh1Yjku7Wn3WKrTJoTEQXMMKJwDs"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent"></div>
+<div class="relative z-10">
+<h3 class="text-3xl font-headline font-bold text-on-surface mb-2">FRACTURE POINT</h3>
+<p class="text-on-surface-variant text-sm max-w-sm">Environmental destruction at a molecular level.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Product Specs: Holographic Display -->
+<section class="py-24 px-8 relative overflow-hidden">
+<div class="max-w-[1400px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-5 flex flex-col gap-10">
+<div class="flex flex-col gap-2">
+<span class="text-primary font-headline font-bold uppercase tracking-[0.3em] text-xs">Architectural Specs</span>
+<h2 class="text-5xl font-headline font-black tracking-tighter text-on-surface">PURE<br/>INTERACTION</h2>
+</div>
+<div class="space-y-6">
+<div class="flex gap-6 items-start">
+<div class="p-3 rounded-lg bg-primary-container/20 border border-primary/20">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">speed</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-on-surface uppercase text-sm tracking-widest">Quantum SSD</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed mt-1">Instantaneous world loading and data streaming at 12GB/s.</p>
+</div>
+</div>
+<div class="flex gap-6 items-start">
+<div class="p-3 rounded-lg bg-tertiary-container/20 border border-tertiary/20">
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">visibility</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-on-surface uppercase text-sm tracking-widest">Ray Reconstruction</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed mt-1">Neural-powered light paths for indistinguishable reality.</p>
+</div>
+</div>
+<div class="flex gap-6 items-start">
+<div class="p-3 rounded-lg bg-secondary-container/20 border border-secondary/20">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">headphones</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-on-surface uppercase text-sm tracking-widest">3D Audio Engine</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed mt-1">Spatial soundscapes that wrap around your consciousness.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-7 relative">
+<div class="glass-panel ghost-border p-12 rounded-2xl relative aspect-[16/10] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(88,191,255,0.1),transparent)]"></div>
+<img alt="DualSense Internal" class="relative z-10 w-4/5 object-contain rotate-12 drop-shadow-2xl" data-alt="Exploded view technical diagram of a modern gaming controller showing internal haptic motors and circuits with neon accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWvZRFWPlIpBryszNrQDE7FVIh7zI2AYQ1ATiSEChFoM4-asCfbk6X9kbsUVFwpOneNDts51U4qQ69pAD9ifa3fEHhYqWvpcnzO-mZvrqEeB23xQJhYFArj85e6K1eMaFb5XCo-JqWhVHPNNffjEMq8Z2kBB95YvSiy2B--DYPbst4f8BEsoJL2rD2FC5P9IuJEI79QYHYaJuzK6-WHBp0cvEyMhOH-yYPc_pOL5NYwMc1inxuFqZZASLROYpRk_IYnV2bxaotGv0"/>
+<!-- Floating Data Points -->
+<div class="absolute top-1/4 right-10 flex flex-col items-end">
+<div class="h-[1px] w-32 bg-primary/40 mb-2"></div>
+<span class="text-[10px] text-primary font-bold uppercase tracking-widest">Adaptive Triggers V2</span>
+</div>
+<div class="absolute bottom-1/4 left-10 flex flex-col items-start">
+<div class="h-[1px] w-32 bg-primary/40 mb-2"></div>
+<span class="text-[10px] text-primary font-bold uppercase tracking-widest">L-Ion Plasma Battery</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="bg-slate-950 w-full py-12 px-8 border-t border-slate-800/50">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6 max-w-[1920px] mx-auto">
+<div class="flex flex-col gap-2">
+<div class="text-lg font-bold text-slate-100 font-headline">CLAIRVEX</div>
+<div class="text-slate-500 font-['Manrope'] text-xs tracking-widest uppercase">© 2024 CLAIRVEX INTERACTIVE. ALL PROTOCOLS RESERVED.</div>
+</div>
+<div class="flex gap-8 font-['Manrope'] text-xs tracking-widest uppercase">
+<a class="text-slate-500 hover:text-sky-300 transition-colors" href="#">Terminal</a>
+<a class="text-slate-500 hover:text-sky-300 transition-colors" href="#">Encryption</a>
+<a class="text-slate-500 hover:text-sky-300 transition-colors" href="#">Privacy</a>
+<a class="text-slate-500 hover:text-sky-300 transition-colors" href="#">Dispatch</a>
+</div>
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full border border-slate-800 flex items-center justify-center hover:bg-sky-400/10 transition-colors cursor-pointer group">
+<span class="material-symbols-outlined text-sm text-slate-500 group-hover:text-sky-400">share</span>
+</div>
+<div class="w-10 h-10 rounded-full border border-slate-800 flex items-center justify-center hover:bg-sky-400/10 transition-colors cursor-pointer group">
+<span class="material-symbols-outlined text-sm text-slate-500 group-hover:text-sky-400">forum</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

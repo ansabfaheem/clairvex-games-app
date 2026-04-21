@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { 
+    font-family: 'Manrope', sans-serif; 
+    background-color: #080e19; 
+    color: #e0e5f6; 
+  }
+}
+
+@layer components {
+  .font-headline { font-family: 'Space Grotesk', sans-serif; }
+  .glass-panel { 
+    background: rgba(30, 38, 54, 0.4);
+    backdrop-filter: blur(40px);
+    -webkit-backdrop-filter: blur(40px);
+  }
+  .ghost-border {
+    border: 1px solid rgba(88, 191, 255, 0.15);
+  }
+  .ghost-border:hover {
+    border-color: rgba(88, 191, 255, 0.6);
+  }
+  .metallic-glow {
+    background: linear-gradient(135deg, #58bfff 0%, #00b3fe 100%);
+  }
+  .ambient-glow {
+    box-shadow: 0 20px 50px rgba(0, 180, 255, 0.08); /* Primary color */
+  }
+}
